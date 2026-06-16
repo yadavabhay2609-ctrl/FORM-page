@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>InternConnect</title>
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+    <h1>InternConnect - Internship Application Form</h1>
+
+    <form method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required><br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input
+                type="tel"
+                id="phone"
+                pattern="[0-9]{10}"
+                required>
+            <br><br>
+
+            <label for="date">Available From:</label>
+            <input type="date" id="date">
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Internship Details</legend>
+
+            <p>Select Role:</p>
+
+            <input type="radio" id="web" name="role">
+            <label for="web">Web Developer</label>
+
+            <input type="radio" id="java" name="role">
+            <label for="java">Java Developer</label>
+
+            <input type="radio" id="ui" name="role">
+            <label for="ui">UI/UX Designer</label>
+
+            <br><br>
+
+            <label for="skill">
+                Skill Level:
+            </label>
+
+            <input
+                type="range"
+                id="skill"
+                min="1"
+                max="10">
+
+            <br><br>
+
+            <label for="tech">
+                Preferred Technology:
+            </label>
+
+            <input
+                list="technologies"
+                id="tech">
+
+            <datalist id="technologies">
+                <option value="HTML">
+                <option value="CSS">
+                <option value="JavaScript">
+                <option value="Java">
+                <option value="Python">
+                <option value="React">
+            </datalist>
+
+            <br><br>
+
+            <label for="about">
+                Why should we hire you?
+            </label>
+
+            <br>
+
+            <textarea
+                id="about"
+                rows="5"
+                cols="40">
+            </textarea>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">
+            Submit Application
+        </button>
+
+    </form>
+
+</body>
+</html>
